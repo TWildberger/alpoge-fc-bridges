@@ -1,0 +1,5 @@
+'SerreUniformityBridge.full_imp_hasFullTorsionAction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SerreUniformityBridge.fc_serre_uniformity_above_of_withoutCM' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SerreUniformityBridge.fc_serre_uniformity_of_alpoge' depends on axioms: [propext, Classical.choice, Quot.sound]

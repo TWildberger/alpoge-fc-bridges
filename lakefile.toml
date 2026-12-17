@@ -1,6 +1,13 @@
 name = "AlpogeFcBridges"
-version = "0.1.0"
-defaultTargets = ["FermatCatalanFullBridge", "ExtendedRiemannAndArtinBridge"]
+version = "0.2.0"
+defaultTargets = [
+  "FermatCatalanFullBridge",
+  "ExtendedRiemannAndArtinBridge",
+  "ErdosSzemerediBridge",
+  "Erdos936Bridge",
+  "SerreUniformityBridge",
+  "EllipticDivisibilityBridge",
+]
 
 [[require]]
 name = "mathlib"
@@ -14,3 +21,19 @@ roots = ["FermatCatalanFullBridge"]
 [[lean_lib]]
 name = "ExtendedRiemannAndArtinBridge"
 roots = ["ExtendedRiemannAndArtinBridge"]
+
+[[lean_lib]]
+name = "ErdosSzemerediBridge"
+roots = ["ErdosSzemerediBridge"]
+
+[[lean_lib]]
+name = "Erdos936Bridge"
+roots = ["Erdos936Bridge"]
+
+[[lean_lib]]
+name = "SerreUniformityBridge"
+roots = ["SerreUniformityBridge"]
+
+[[lean_lib]]
+name = "EllipticDivisibilityBridge"
+roots = ["EllipticDivisibilityBridge"]

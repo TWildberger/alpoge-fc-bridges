@@ -1,0 +1,9 @@
+'EllipticDivisibilityBridge.xDen_hasPrimitivePrimeDivisor_atTop_of_alpoge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EllipticDivisibilityBridge.eventually_hasPrimitivePrimeDivisor_of_goodPrimeSupport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EllipticDivisibilityBridge.fc_silverman_eds_primitive_prime_divisors_of_alpoge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
