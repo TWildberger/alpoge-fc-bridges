@@ -1,0 +1,14 @@
+'FermatCatalanFullBridge.hurwitz_reciprocal_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatCatalanFullBridge.fc_fermatCatalan_explicit_le_of_abcInequalityRationals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FermatCatalanFullBridge.fc_fermatCatalan_of_abcInequalityRationals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FermatCatalanFullBridge.fc_fermatCatalan_of_abc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatCatalanFullBridge.fc_darmon_granville_of_abcInequalityRationals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FermatCatalanFullBridge.fc_beal_above_bound_of_abcInequalityRationals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

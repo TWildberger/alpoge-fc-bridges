@@ -1,0 +1,12 @@
+'ExtendedRiemannAndArtinBridge.fc_extended_riemann_hypothesis_of_alpoge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendedRiemannAndArtinBridge.fc_hooleyHypothesis_of_alpoge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendedRiemannAndArtinBridge.fc_artin_parts_i_of_alpoge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendedRiemannAndArtinBridge.fc_artin_parts_ii_of_alpoge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendedRiemannAndArtinBridge.fc_artin_power_not_modeq_one_of_alpoge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendedRiemannAndArtinBridge.fc_artin_power_modeq_one_of_alpoge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

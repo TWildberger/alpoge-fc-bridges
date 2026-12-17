@@ -1,0 +1,16 @@
+name = "AlpogeFcBridges"
+version = "0.1.0"
+defaultTargets = ["FermatCatalanFullBridge", "ExtendedRiemannAndArtinBridge"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "d13f23b723b8a846827a245b89c10fc7d3f11612"
+
+[[lean_lib]]
+name = "FermatCatalanFullBridge"
+roots = ["FermatCatalanFullBridge"]
+
+[[lean_lib]]
+name = "ExtendedRiemannAndArtinBridge"
+roots = ["ExtendedRiemannAndArtinBridge"]
